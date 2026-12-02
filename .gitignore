@@ -1,0 +1,89 @@
+# ==========================================
+# Build & Install Directories (Any Depth)
+# ==========================================
+build/
+build-*/
+out/
+install/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest*.txt
+CTestTestfile.cmake
+_deps/
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# ==========================================
+# C++ Compiled Objects, Libraries & Binaries
+# ==========================================
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Static & shared libraries
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exp
+
+# Executables & debug symbols
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.dSYM/
+
+# ==========================================
+# Graphics / Vulkan Artifacts
+# ==========================================
+*.spv
+
+# ==========================================
+# IDEs & Editors (Rider, VS Code, Visual Studio)
+# ==========================================
+# JetBrains Rider / CLion
+.idea/
+*.sln.iml
+
+# VS Code & Clangd
+.vscode/
+.cache/
+compile_commands.json
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# ==========================================
+# OS-Specific Files
+# ==========================================
+# Linux
+*~
+.directory
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
