@@ -1,0 +1,13 @@
+add_library(Core STATIC)
+target_sources(Core
+  PUBLIC
+  FILE_SET HEADERS
+  BASE_DIRS ${ENGINE_INCLUDE_DIR}
+  FILES ${ENGINE_INCLUDE_DIR}/Eden/Core/Application.h
+  PRIVATE FILE_SET privHeaders TYPE HEADERS
+  BASE_DIRS ${ENGINE_INCLUDE_DIR}
+  FILES ${ENGINE_INCLUDE_DIR}/Eden/Core/Window.h
+  PRIVATE Application.cpp
+)
+
+install(TARGETS Core FILE_SET HEADERS)
