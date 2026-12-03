@@ -10,4 +10,9 @@ target_sources(Core
   PRIVATE Application.cpp
 )
 
+find_package(glfw3 3.5 REQUIRED
+  PATHS ${CMAKE_SOURCE_DIR}/../install/lib/cmake/glfw3)
+
+target_link_libraries(Core PRIVATE glfw)
+
 install(TARGETS Core FILE_SET HEADERS)
